@@ -11,11 +11,11 @@
   displayName: 'Calculate version'
 
 - task: DotNetCoreCLI@2
-  displayName: 'Install dotnet 6 workloads'
+  displayName: 'Install Android and iOS workloads'
   inputs:
     command: 'custom'
     custom: 'workload'
-    arguments: 'install android ios macos maccatalyst'
+    arguments: 'install android ios'
 
 - task: MSBuild@1
   displayName: 'Restore solution packages'
